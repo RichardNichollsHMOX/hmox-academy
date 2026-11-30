@@ -57,6 +57,8 @@ window.HMOX_GLOSSARY = [
   ["Money and finance", "ICR (interest cover ratio)", "How far the rent must exceed the mortgage interest, tested at a higher “stress” rate than the real one. Lenders set their own: always confirm live with a broker."],
   ["Money and finance", "Bricks-and-mortar valuation", "Valuing the HMO as a house, by comparing it with similar homes sold nearby. The usual basis for smaller HMOs."],
   ["Money and finance", "Investment valuation", "Valuing the HMO as a business, based on the income it earns. The usual basis for larger HMOs; possible for a well-run small one."],
+  ["Money and finance", "Down valuation", "When a lender's surveyor values a house below the agreed price, so the loan shrinks. It is the lender's funding position, not the market price. On an HMO it usually means the house was priced on income but valued as a house."],
+  ["Money and finance", "Reconsideration of value", "A reasoned request asking the lender to look again at a low valuation, backed by specific comparable sales. Used when the basis was right but the evidence was thin."],
   ["Money and finance", "GDV", "Gross development value: what a project will be worth once it is finished."],
   ["Money and finance", "ROCE", "Return on capital employed: the yearly profit as a percentage of the cash the investor actually put in."],
   ["Money and finance", "SPV", "A limited company set up just to own property. Many higher-rate taxpayers use one because of Section 24. Structure is a question for a specialist accountant."],
