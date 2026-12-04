@@ -626,7 +626,15 @@ window.HMOX_COURSE = {
           "Management ceiling: co-living up to T1, agent or landlord with systems up to T2, active private landlord up to T3, passive or live-in landlord up to T4."
         ], p: ["Take the middle of the three building readings, then cap it by the two ceilings. “A brand-new conversion is usually a Tier 2 asset wearing a Tier 1 price. Read the tier, not the finish.”"] },
         { h: "“I've had a down valuation”", p: [
-          "This is very rarely true. Usually the lender's valuer simply did not reach the borrower's hopes, because the hopes were built on launch rents or new-room rates rather than the many settled comparables a valuer uses."
+          "There is rarely one cause. On an established HMO bought as a going concern, the usual reasons are:"
+        ], list: [
+          "The wrong lender for the house: a lender whose surveyor values on bricks and mortar, so the HMO is valued as a house rather than as an investment (see “The right lender for the right HMO”).",
+          "A real problem with the building: structural issues, damp, or work done without the right sign-offs.",
+          "A compliance or lawful-use gap: no licence, out-of-date certificates, or no evidence the HMO use is lawful.",
+          "Hopes built on launch rents or new-room rates rather than the settled comparables a valuer uses."
+        ]},
+        { h: "New developments: the GDV gap", p: [
+          "A new scheme valued for its end value (GDV) is a different case. The valuer usually takes a blended rent roll over the mortgage term, assuming launch rents ease towards settled rents, and adds caution on top. That pulls the GDV below a figure built on launch rents. The answer is evidence: settled comparable rents and sales, and a documented scheme, not a different lender."
         ]},
         { h: "Rules for anything we write", list: [
           "Every figure has a named source and a date. Give ranges, not false precision. Say whether rents include bills, every time.",
@@ -637,11 +645,12 @@ window.HMOX_COURSE = {
       questions: [
         { q: "How does HMO X describe what you are valuing in an HMO?", o: ["A house and a business", "A house only", "A business only", "A pension"], a: 0, why: "Start with the house, then let the business earn any premium above it." },
         { q: "What is the default valuation basis for most small C4 HMOs?", o: ["Bricks and mortar", "Investment (income)", "Replacement cost", "Auction guide"], a: 0, why: "Investment valuation is the default for sui generis and possible on well-specified C4s." },
-        { q: "Two HMOs have the same rent but one costs much more to run. What happens to its value?", o: ["Higher gross yield, lower price", "Same price", "Lower gross yield", "Higher price"], a: 0, why: "Valuers work back from net. “Net is king.”" },
+        { q: "Two HMOs have the same rent but one costs much more to run. What happens to its value?", o: ["A lower price", "The same price", "A higher price", "It depends only on the bedroom count"], a: 0, why: "Valuers work back from the net income. Higher running costs mean less net income, so a lower price. “Net is king.”" },
         { q: "What does an old asking price that never sold tell you?", o: ["Where the market refused to buy", "The floor price", "The refinance value", "A midpoint to split"], a: 0, why: "Sold and completed evidence comes first." },
         { q: "An HMO's three building tests read T2, T3 and T3, in a B location with an active private landlord. What is its home tier?", o: ["T3", "T2", "T4", "T1"], a: 0, why: "The middle reading is T3; neither ceiling pulls it lower." },
         { q: "What is the label for Tier 5?", o: ["Distressed / Opportunity", "Basic / Functional", "Add-Value / Redevelopment", "Standard / Older En-Suite"], a: 0, why: "Edition 2 uses Distressed / Opportunity." },
-        { q: "A client says they've had a down valuation. What is usually going on?", o: ["The valuer didn't reach their hopes, which were built on launch rents", "The property has subsidence", "The council has revoked the licence", "Rents fell overnight"], a: 0, why: "Valuers use settled comparables, not new-room rates." },
+        { q: "A client buying an established HMO says they've had a down valuation. What could be going on?", o: ["Any of these: the wrong lender valuing it as a house, a structural issue, a compliance gap, or hopes built on launch rents", "Only that the asking price was too high", "Only that the council has revoked the licence", "Nothing: lenders' valuations are always right"], a: 0, why: "There is rarely one cause. Find out the basis the surveyor used and what they relied on before deciding the answer." },
+        { q: "A developer's new HMO is valued below the GDV they expected. What is usually going on?", o: ["The valuer used a blended rent roll, with launch rents easing over time, and added caution", "They chose the wrong lender", "The house has subsidence", "The council refused the licence"], a: 0, why: "On new schemes the GDV gap usually comes from blended rents and caution. Lender choice matters most for established HMOs bought as going concerns." },
         { q: "A client asks what LTV and ICR a lender will use. What do you say?", o: ["Confirm live with a broker", "Quote the latest criteria table", "Give our best guess", "Use their last mortgage"], a: 0, why: "We never print live lender criteria." }
       ]
     },
@@ -790,7 +799,7 @@ window.HMOX_COURSE = {
           ["Bricks and mortar", "Values the building as a house, against comparable house sales nearby. The income does not set the figure. Fine for a small, lightly adapted HMO that would go back to being a family home."],
           ["Income (investment)", "Values the business: the rent roll capitalised at a yield. The right basis for an HMO whose worth is in its income, not its walls."]
         ], p: [
-          "When a property is priced on income but valued on bricks, the two figures pull apart. That gap is the down valuation."
+          "When a property is priced on income but valued on bricks, the two figures pull apart. That gap is the down valuation. Lender choice matters most for established HMOs bought as going concerns; on new developments the GDV gap usually comes from blended rents and valuer caution instead, and structural or compliance problems cause down valuations whatever the lender."
         ]},
         { h: "Three lender families", table: { head: ["Lender family", "How it tends to value", "Best fit", "Watch out"], rows: [
           ["Mainstream buy-to-let lenders and building societies", "On bricks and mortar, sometimes with a small uplift. Income is not the driver", "Small, lightly adapted C4 that would go back to a family home", "Down-values anything priced on income"],
@@ -835,7 +844,7 @@ window.HMOX_COURSE = {
       ],
       questions: [
         { q: "What is a down valuation?", o: ["A lender's funding position, not the market's clearing price", "Proof the asking price is wrong", "The price the house will sell for", "A council valuation for tax"], a: 0, why: "It reflects how that lender's surveyor valued the house, not what the market will pay." },
-        { q: "What causes most HMO down valuations?", o: ["Pricing on income but valuing on bricks and mortar", "Too many photos in the listing", "A high EPC rating", "Selling by Committed Sale"], a: 0, why: "When the two bases are used for one house, the figures pull apart." },
+        { q: "On an established HMO bought as a going concern, what is a common cause of a down valuation that the right lender avoids?", o: ["Pricing on income but valuing on bricks and mortar", "Too many photos in the listing", "A high EPC rating", "Selling by Committed Sale"], a: 0, why: "When the two bases are used for one house, the figures pull apart. Structural and compliance problems cause down valuations too, whatever the lender." },
         { q: "Which HMO is fine with a mainstream buy-to-let lender?", o: ["A small, lightly adapted C4 that would go back to a family home", "A 9-bed sui generis HMO", "An all en-suite studio house", "A block of studios"], a: 0, why: "Mainstream lenders value on bricks, which suits houses that could be family homes again." },
         { q: "A buyer's lender is a specialist HMO lender. Is an income valuation guaranteed?", o: ["No; check the method, as some lean cautious or part-bricks", "Yes, always", "Only for C4 houses", "Only at auction"], a: 0, why: "The label matters less than the method." },
         { q: "How many warning signs mean you should plan for an income-basis lender?", o: ["Two or more", "Only all five", "None; the buyer handles it", "One is never enough, even if it is sui generis"], a: 0, why: "Two or more signs: assume it needs an income-basis lender." },
@@ -921,9 +930,15 @@ window.HMOX_COURSE = {
           "2025: a two-tier market, where HMOs sell well if they are a clear deal or an ideal turnkey asset.",
           "2026: “Most HMOs need to hit at least 12% gross yield” to work as an investment. The Renters' Rights Act is “a market reset” that rewards quality."
         ]},
-        { h: "Where yields sit (2026)", table: { head: ["Market", "Gross yield on compliant stock"], rows: [
-          ["Most Midlands and northern markets", "11.50% to 12.50%"], ["South coast and southern commuter belt", "9.50% to 10.75%"], ["Our register: T2 / T3 / T4", "12.0% / 12.9% / 14.8%"]
-        ]}, p: ["The average yield at exchange across recent HMO X sales has been about 13%, with some southern sales under 10%."] },
+        { h: "Where yields sit (late 2026)", table: { head: ["Market", "Typical gross yield band, small (C4) HMOs"], rows: [
+          ["North West, North East and Yorkshire", "About 13% to 16%"],
+          ["East and West Midlands, and Wales", "About 12% to 15%"],
+          ["South East, East of England, South West and the South Coast", "About 10.5% to 14%"],
+          ["London", "About 9% to 11.5%"]
+        ]}, p: [
+          "These are the middle of our town bands in each region, from the analyser data of 27 November 2026. Large (sui generis) HMOs usually start about a point lower in the same town. The average yield at exchange across recent HMO X sales has been about 13%, with some southern sales under 10%.",
+          "Every town has its own band, and the bands move as the weekly scans add evidence. Never quote a regional range as a town's yield: use HMO X's up-to-date dataset, which you can find by asking the Team Analyser."
+        ] },
         { h: "Lessons that keep coming back", list: [
           "Judge an HMO by its long-term net income and occupancy, not launch-day rents or how it looks. “Net income is all that counts.”",
           "Oversupply can wipe out rent growth. “HMOs are the most transient property type”: most new HMOs aim at the top of the market and settle into the middle tiers as newer stock arrives.",
@@ -939,8 +954,8 @@ window.HMOX_COURSE = {
           ["Rooms wanted against rooms listed", "Real demand, rather than supply. Stagnating rents usually mean oversupply."],
           ["Jobs density and claimants", "Whether there is work to support rents."]
         ]},
-        { h: "What we say publicly", p: ["These are the figures on hmox.co.uk (November 2026). Use them in anything a client sees."], list: [
-          "5,100+ HMO sales, auction lots and listings from the last two years, and 23,400+ room rents from the last 12 months, across 320 towns, each with its own evidence. New sales, rents and our own valuations are added every Friday.",
+        { h: "What we say publicly", p: ["Use the live count shown on our tools pages in anything a client sees; the website may lag behind it. For the latest figure, or a town\'s own evidence, ask the Team Analyser."], list: [
+          "Our evidence base is growing fast: as at early December 2026, 6,000+ HMO sales, auction lots and listings from the last two years, and 29,500+ room rents from the last 12 months, across 320 towns, each with its own evidence. New sales, rents and our own valuations are added every week, and the tools pages always show the live count.",
           "700+ HMO sales completed since 2018, and 150+ HMO valuations carried out every month.",
           "The UK's first auction house dedicated solely to HMOs, launched June 2025.",
           "HMO X Sales charges buyers 0% commission."
@@ -958,11 +973,11 @@ window.HMOX_COURSE = {
       ],
       questions: [
         { q: "When does HMO X date the turning point when yields started rising almost everywhere?", o: ["October 2022", "March 2020", "June 2016", "May 2026"], a: 0, why: "After the mini-budget; rent growth then became what protected value." },
-        { q: "Roughly what gross yield does compliant HMO stock sell at in most Midlands and northern markets?", o: ["11.50% to 12.50%", "6% to 7%", "18% to 20%", "9.50% to 10.75%"], a: 0, why: "9.50% to 10.75% is the south coast and commuter belt." },
+        { q: "Roughly what gross yield band do small HMOs sell at in most northern markets?", o: ["About 13% to 16%", "About 6% to 8%", "About 9% to 11.5%", "About 20% to 25%"], a: 0, why: "9% to 11.5% is London. For a town\'s own band, ask the Team Analyser." },
         { q: "What usually happens to local HMO values around an Article 4 direction?", o: ["A dip in the run-up, then established HMOs are protected", "A permanent collapse", "An instant doubling", "Nothing"], a: 0, why: "The rush of conversions comes before enforcement; lawful use then becomes valuable." },
         { q: "What does an active rent-to-rent contract usually do to a sale value?", o: ["Reduces it to bricks and mortar", "Adds a premium", "Has no effect", "Doubles the yield"], a: 0, why: "Buyers won't pay the HMO premium for it." },
         { q: "How is the affordability floor worked out?", o: ["Resident median earnings × 30% ÷ 12", "Average room rent × 12", "House price ÷ 30", "Workplace earnings ÷ 52"], a: 0, why: "It is a derived figure, labelled as derived." },
-        { q: "Which figure can you use publicly for HMO X's evidence base?", o: ["23,400+ room rents from the last 12 months", "Every HMO in the UK", "1 million comparables", "Whatever the latest internal count shows"], a: 0, why: "Use the figures on hmox.co.uk in anything a client sees." },
+        { q: "A client asks what yield HMOs sell at in their town. Where do you get the figure?", o: ["HMO X\'s up-to-date dataset, by asking the Team Analyser", "The regional range in this module", "A neighbouring town\'s figure", "An old social media post"], a: 0, why: "Every town has its own band and it moves weekly as evidence is added." },
         { q: "A town is missing an earnings figure. What do you do?", o: ["Report the gap", "Use the neighbouring town's figure", "Use the regional average", "Leave it blank without comment"], a: 0, why: "Never estimate a missing figure." }
       ]
     },
