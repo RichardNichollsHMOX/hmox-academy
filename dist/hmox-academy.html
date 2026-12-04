@@ -251,7 +251,7 @@ window.HMOX_COURSE = {
         { h: "How the business fits together", terms: [
           ["Sales and auctions", "HMO X Sales (Committed Sale and bespoke sales) and HMO X Auctions."],
           ["Reports and consultancy", "Valuations, Health Checks, Exit Planning, GDV appraisals, buyer packs and Location Intelligence Reports."],
-          ["Tools", "Five online tools built on our own evidence: Value My HMO, Tier Test, GDV Appraisal, Find My Next HMO and the Location Intelligence Report."],
+          ["Tools", "Five online tools built on our own evidence: Value My HMO, the HMO Health Pass, the GDV Appraisal, Find My Next HMO and the Location Intelligence Report."],
           ["Community and education", "The HMO X Hub, free to join, with the weekly Community Call."],
           ["Specialist partners", "Planning, compliance, finance, legal and financial planning, through named partners."]
         ]},
@@ -1004,17 +1004,17 @@ window.HMOX_COURSE = {
           ["Property Information Report", "A 16-section brief that reads the asset end to end, from the investment verdict to the compliance pack. “A brief, not a brochure.”", "Included with listings"],
           ["Hand-prepared GDV report", "A 13-section report for towns with thin evidence.", "On request; recommend the instant GDV Appraisal first"]
         ]}},
-        { h: "Our online tools", p: ["Five tools built on the evidence our team has gathered and checked by hand. Each report ends with next steps. All prices are plus VAT."], table: { head: ["Tool", "What it answers", "Price", "Time"], rows: [
-          ["Value My HMO", "What it is worth, buyer demand from 1 to 5 at that figure, and the route to market that fits", "£19.99 launch price (RRP £99)", "About 3 minutes"],
-          ["Tier Test", "Home tier T1 to T5, trading position, five-year trajectory, legal position and what to fix", "£99 launch price (RRP £299)", "About 10 minutes"],
-          ["GDV Appraisal", "Refinance and sales GDV, the rent a lender will use, and the purchase price that makes it stack", "£99 launch price (RRP £299)", "About 8 minutes"],
+        { h: "Our online tools", p: ["Five tools built on the evidence our team has gathered and checked by hand. Each report ends with next steps. All prices are plus VAT (prices from 2 December 2026)."], table: { head: ["Tool", "What it answers", "Price", "Time"], rows: [
+          ["Value My HMO", "What it is worth, buyer demand from 1 to 5 at that figure, and the route to market that fits", "£19.99", "About 3 minutes"],
+          ["HMO Health Pass (formerly the Tier Test)", "Home tier T1 to T5, rent against its tier, five-year trajectory, legal position and what to fix, with 12 months' access to a live report: a dashboard, key compliance dates and what has moved since the last visit", "£99 until 31 January 2027, then £299", "About 10 minutes"],
+          ["GDV Appraisal", "Refinance and sales GDV, the rent a lender will use, and the purchase price that makes it stack", "£99 until 31 January 2027, then £299", "About 8 minutes"],
           ["Find My Next HMO", "Where to buy, what the buyer's capital reaches, and HMO X stock that fits their brief", "Free", "About 4 minutes"],
-          ["Location Intelligence Report", "The full picture for one town: priced example HMOs, room rents by tier, demand against supply, best postcode districts", "£99 launch price (RRP £199)", "On request"]
+          ["Location Intelligence Report", "The full picture for one town: priced example HMOs, room rents by tier, demand against supply, best postcode districts", "Instant report £99 until 31 January 2027, then £199; hand-prepared report £299 where we don't yet cover the town", "Instant for covered towns; hand-prepared in 3 working days"]
         ]}},
         { h: "How the tools work", terms: [
-          ["Credit rule", "Every tool fee is credited in full to the client's next step with HMO X, within 12 months."],
-          ["One property file", "Value My HMO, the Tier Test and the GDV Appraisal share one property file in the client's browser, so answers carry across. Nothing leaves their device until they ask for a report."],
-          ["Indicative, not RICS", "The tools give indicative figures from our evidence. A valuer's follow-up confirms them with local comparables. The Tier Test is never free."]
+          ["What is credited", "Value My HMO's £19.99 is credited against the Committed Sale onboarding fee if the owner sells with us. The Health Pass, GDV and Location Intelligence Report fees are not credited. A consultation call's £150 is credited against the route the client chooses."],
+          ["One property file", "Value My HMO, the Health Pass and the GDV Appraisal share one property file in the client's browser, so answers carry across. Nothing leaves their device until they ask for a report."],
+          ["Indicative, not RICS", "The tools give indicative figures from our evidence. A valuer's follow-up confirms them with local comparables. The Health Pass is never free."]
         ]},
         { h: "Behind the scenes", terms: [
           ["Team Analyser", "Our buyer demand engine for the 320-town grid: a score, five reads, a price lever, route fit, comparables and room rents."],
@@ -1031,9 +1031,11 @@ window.HMOX_COURSE = {
       questions: [
         { q: "What is the Committed Sale fee?", o: ["£400 onboarding + 2%, minimum £4,000, plus VAT", "£1,000 onboarding + 3%, no minimum", "1.5% with no onboarding fee", "£995 fixed"], a: 0, why: "The onboarding fee is deducted on completion." },
         { q: "What is the HMO X Auctions fee?", o: ["£400 onboarding + 2.5%, minimum £5,000, plus VAT", "£400 onboarding + 2%, minimum £4,000", "£150, credited", "10% of the hammer price"], a: 0, why: "There is also an option for the buyer to pay half the fee." },
-        { q: "What does Value My HMO cost at launch?", o: ["£19.99 + VAT (RRP £99 + VAT)", "It is free", "£99 + VAT", "£150 + VAT"], a: 0, why: "Credited in full to the client's next step with HMO X." },
-        { q: "A client asks if the Tier Test is free. What do you say?", o: ["It is £99 + VAT at launch, credited to their next step with HMO X", "Yes, it is free", "Only for auction sellers", "It is £995"], a: 0, why: "It must never be called free." },
-        { q: "Which tool is free?", o: ["Find My Next HMO", "Value My HMO", "Tier Test", "GDV Appraisal"], a: 0, why: "It matches buyers to towns and to HMO X stock." },
+        { q: "What does Value My HMO cost?", o: ["£19.99 + VAT", "It is free", "£99 + VAT", "£150 + VAT"], a: 0, why: "Credited against the Committed Sale onboarding fee if the owner sells with us." },
+        { q: "A client asks if the HMO Health Pass is free. What do you say?", o: ["It is £99 + VAT until 31 January 2027, then £299 + VAT, with 12 months' access to their live report", "Yes, it is free", "Only for auction sellers", "It is £995"], a: 0, why: "It must never be called free, and its fee is not credited against other services." },
+        { q: "A client paid £19.99 + VAT for Value My HMO and now wants to sell with us. What happens to that fee?", o: ["It is credited against the Committed Sale onboarding fee", "It is refunded in cash", "It is credited against any service", "Nothing"], a: 0, why: "Only Value My HMO is credited, and only against the Committed Sale onboarding fee." },
+        { q: "What is the difference between the HMO Health Pass and the HMO Health Check?", o: ["The Health Pass is the £99 online tool with a 12-month live report; the Health Check is our £995 service with a visit from Richard", "They are the same thing", "The Health Check is the free version", "The Health Pass is only for sellers"], a: 0, why: "Similar names, very different products: don't mix them up with clients." },
+        { q: "Which tool is free?", o: ["Find My Next HMO", "Value My HMO", "HMO Health Pass", "GDV Appraisal"], a: 0, why: "It matches buyers to towns and to HMO X stock." },
         { q: "Which service suits an owner who is holding, not selling?", o: ["HMO Health Check", "Committed Sale", "HMO X Auctions", "Back to Resi"], a: 0, why: "A hold-and-review diagnostic with a visit from Richard." },
         { q: "What does a CSA call with Richard cost?", o: ["£150 + VAT, credited against the route chosen", "Free", "£995 + VAT", "£19.99 + VAT"], a: 0, why: "The sales appraisal itself is free." }
       ]
@@ -1452,7 +1454,8 @@ window.HMOX_GLOSSARY = [
   ["Selling and HMO X services", "Exit Planning", "A plan for owners selling in 12 to 36 months: how to lift the value first and when to launch. £995 + VAT for the first HMO."],
   ["Selling and HMO X services", "HMO Health Check", "A review of an HMO the owner is keeping: where its rent sits against its tier, its compliance and what to spend to get it back to full potential. £995 + VAT per HMO, including a visit from Richard."],
   ["Selling and HMO X services", "Hold and review", "Our advice when selling now is not right: keep the HMO and agree a date to look again."],
-  ["Selling and HMO X services", "HMO X tools", "Our online tools on tools.hmox.co.uk: Value My HMO, the Tier Test, the GDV Appraisal, Find My Next HMO (free) and the Location Intelligence Report."],
+  ["Selling and HMO X services", "HMO Health Pass", "Our online tool for an HMO an owner is keeping or preparing to sell or refinance (formerly the Tier Test): its tier, rent against its tier, what to fix, and 12 months' access to a live report with key compliance dates. £99 + VAT until 31 January 2027, then £299 + VAT. Not the same as the HMO Health Check, which is our £995 service with a visit."],
+  ["Selling and HMO X services", "HMO X tools", "Our online tools on tools.hmox.co.uk: Value My HMO, the HMO Health Pass (formerly the Tier Test), the GDV Appraisal, Find My Next HMO (free) and the Location Intelligence Report."],
   ["Selling and HMO X services", "The HMO X Hub", "Our online community for HMO investors at mighty.hmox.co.uk, free to join until 31 December 2027. Every guide in it links to the HMO X tool that fits."]
 ];
 

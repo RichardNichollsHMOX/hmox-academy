@@ -73,6 +73,7 @@ window.HMOX_GLOSSARY = [
   ["Selling and HMO X services", "Exit Planning", "A plan for owners selling in 12 to 36 months: how to lift the value first and when to launch. £995 + VAT for the first HMO."],
   ["Selling and HMO X services", "HMO Health Check", "A review of an HMO the owner is keeping: where its rent sits against its tier, its compliance and what to spend to get it back to full potential. £995 + VAT per HMO, including a visit from Richard."],
   ["Selling and HMO X services", "Hold and review", "Our advice when selling now is not right: keep the HMO and agree a date to look again."],
-  ["Selling and HMO X services", "HMO X tools", "Our online tools on tools.hmox.co.uk: Value My HMO, the Tier Test, the GDV Appraisal, Find My Next HMO (free) and the Location Intelligence Report."],
+  ["Selling and HMO X services", "HMO Health Pass", "Our online tool for an HMO an owner is keeping or preparing to sell or refinance (formerly the Tier Test): its tier, rent against its tier, what to fix, and 12 months' access to a live report with key compliance dates. £99 + VAT until 31 January 2027, then £299 + VAT. Not the same as the HMO Health Check, which is our £995 service with a visit."],
+  ["Selling and HMO X services", "HMO X tools", "Our online tools on tools.hmox.co.uk: Value My HMO, the HMO Health Pass (formerly the Tier Test), the GDV Appraisal, Find My Next HMO (free) and the Location Intelligence Report."],
   ["Selling and HMO X services", "The HMO X Hub", "Our online community for HMO investors at mighty.hmox.co.uk, free to join until 31 December 2027. Every guide in it links to the HMO X tool that fits."]
 ];

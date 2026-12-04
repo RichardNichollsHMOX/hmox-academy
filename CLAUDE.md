@@ -15,7 +15,7 @@ A general introduction to HMO X and to HMOs, for anyone joining the business wha
 ## House rules for the content
 - Brand: teal #4DE3BD, off-black #282829, accent green #0C886B, white; pastels for backgrounds only. Plus Jakarta Sans headings, Open Sans body. Real logo artwork only (text wordmark until we have the file).
 - Voice: "We do not pitch. We brief." British English, plain, no emojis, no estate-agent language. Tier terms word for word (Edition 2).
-- Never name Sprift, never promise an EPC, never call the Tier Test free, no client names or addresses anywhere.
+- Never name Sprift, never promise an EPC, never call the HMO Health Pass (formerly the Tier Test) free, no client names or addresses anywhere.
 - Lessons marked with `confirm:` show a manager-only note listing what still needs Richard's input.
 
 ## How conflicting sources are settled
@@ -26,4 +26,5 @@ Newest wins, in this order: Richard's own instructions; hmox.co.uk (25 Nov 2026)
 2. Hub content fixes for Holly are listed in the doc https://claude.ai/artifact/H6e8Xx8id53LE7oyEWA6ut.
 3. Redress scheme, complaints process, service response times: Holly is redoing the policy pages; Richard will add them. Do not invent them.
 4. Team (Richard, 3 Dec): Lucy Donovan has left; landlords thinking of selling go to Richard Nicholls and Fran; marketing and the Hub are both Holly. Richard Nicholls is also "strategy, market analysis, product and development"; Fran and Georgia are senior team, shown under Leadership with Richard; Ivy and Eric are team support.
-5. Done and confirmed by Richard (26 Nov): Committed Sale minimum £4,000; Auction minimum £5,000; Value My HMO £19.99 + VAT launch price; Hub free to 31 Dec 2027 while the tools launch; hand-prepared GDV stays but push the instant GDV; Hitesh not on the team page; £400 onboarding for both Committed Sale and Auctions (made the same, with a discount for multiple listings); launch premium 12 to 24 months; lender LTV/ICR figures never printed, always "confirm live with a broker"; out-of-date Hub pages are Holly's to fix.
+5. Prices (2 Dec 2026, Richard: "update the whole course to Health Pass and new prices"): Value My HMO £19.99 + VAT, credited only against the Committed Sale onboarding fee; HMO Health Pass, GDV and instant LIR £99 + VAT until 31 Jan 2027, then £299 / £299 / £199, not credited; hand-prepared LIR £299; consultation call £150 credited against the chosen route. On 1 Feb 2027 drop the "until 31 January 2027" wording.
+6. Done and confirmed by Richard (26 Nov): Committed Sale minimum £4,000; Auction minimum £5,000; Value My HMO £19.99 + VAT launch price; Hub free to 31 Dec 2027 while the tools launch; hand-prepared GDV stays but push the instant GDV; Hitesh not on the team page; £400 onboarding for both Committed Sale and Auctions (made the same, with a discount for multiple listings); launch premium 12 to 24 months; lender LTV/ICR figures never printed, always "confirm live with a broker"; out-of-date Hub pages are Holly's to fix.
