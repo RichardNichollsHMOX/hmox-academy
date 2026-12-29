@@ -111,15 +111,16 @@ window.HMOX_COURSE = {
           "Additional licensing: a council can require smaller HMOs (often 3 or 4 occupants) in all or part of its area to be licensed.",
           "Selective licensing: a council can require every privately rented home in an area to be licensed.",
           "Licences usually run for 5 years, carry conditions (occupancy, room sizes, amenities, a named manager) and typically cost £600 to £1,500 or more.",
-          "Licences are not transferable. A buyer must apply for a new licence on completion, with a new fit and proper test."
+          "Licences are not transferable. A buyer must apply for a new licence on completion, with a new fit and proper test.",
+          "Wales is different: mandatory licensing there still covers HMOs of 3 or more storeys with 5 or more people, every landlord and agent must register with Rent Smart Wales, and turning a house into a small HMO (C3 to C4) always needs planning permission."
         ]},
         { h: "Minimum room sizes (licensed HMOs)", table: { head: ["Sleeping room for", "Minimum floor area"], rows: [
           ["One person over 10", "6.51 sqm"], ["Two people over 10", "10.22 sqm"], ["One child under 10", "4.64 sqm"], ["Anyone", "A room under 4.64 sqm cannot be used for sleeping"]
-        ]}, p: ["These are legal minimums. Councils can set higher standards; amenities are typically one bathroom and one WC per five people. The Tier Methodology expects much more: a Tier 2 HMO averages around 10 sqm or more a room."] },
+        ]}, p: ["These are national minimums for England. Many councils set higher local figures, for example where a bedroom has no shared living room or includes a kitchen. The national rules no longer fix a bathroom ratio: figures such as one bathroom and one WC per five people come from each council's own standards, so check the council's file in the HMO Standards Bible. The Tier Methodology expects much more: a Tier 2 HMO averages around 10 sqm or more a room."] },
         { h: "Planning use classes", terms: [
           ["C3", "A dwellinghouse: a family home or a let to one household."],
           ["C4", "A small HMO: 3 to 6 unrelated people sharing. Changing from C3 to C4 is permitted development, unless an Article 4 direction removes that right."],
-          ["Sui generis", "A large HMO: 7 or more people. It always needs planning permission. “The seventh occupant is the universal stop.”"],
+          ["Sui generis", "A large HMO: 7 or more people. Going to 7 or more almost always needs planning permission (the council judges whether the change is material). “The seventh occupant is the universal stop.”"],
           ["Article 4 direction", "A council order removing the C3 to C4 permitted development right, so a new small HMO needs planning permission. Existing lawful HMOs keep their use (grandfather rights)."],
           ["LDC", "A Lawful Development Certificate (section 191) confirms an existing use is lawful: either the HMO use began before the Article 4 direction, or it has run for 10 years continuously with no enforcement. It takes 8 to 12 weeks, sometimes longer."],
           ["Section 257 HMO", "A building converted into self-contained flats that does not meet the 1991 Building Regulations, where fewer than two-thirds are owner-occupied."]
@@ -172,7 +173,10 @@ window.HMOX_COURSE = {
           ["EICR", "Every 5 years; C1, C2 and FI findings put right within 28 days"],
           ["Deposits", "Protected within 30 days (DPS, TDS or MyDeposits) with Prescribed Information; capped at 5 weeks' rent. A deposit failure now blocks possession"],
           ["Right to Rent", "Checked for every adult before the tenancy starts"],
-          ["EPC", "Minimum E to let today; C is proposed for new tenancies from 2028 and all tenancies from 2030. We never promise a client an EPC"]
+          ["Smoke and CO alarms", "A smoke alarm on every storey with living accommodation, and a carbon monoxide alarm in any room with a fixed combustion appliance (except a gas cooker); working on the day a tenancy starts. In a licensed HMO these are licence conditions"],
+          ["Legionella", "A risk assessment is required (it need not be in-depth and the landlord can do it); no routine testing or test certificate is required"],
+          ["Building regulations", "A conversion to an HMO normally needs building regulations approval: ask for the completion (or regularisation) certificate"],
+          ["EPC", "Minimum E to let today. The government has confirmed a minimum of C, on new EPC measures, for all tenancies by 1 October 2030, with a £10,000 spending cap; the law is still to be made. Rooms let one by one in a shared house don't usually need their own EPC, so the minimum often doesn't bite on an HMO yet, but a bill before Parliament could bring HMOs in. We never promise a client an EPC"]
         ]}},
         { h: "Fire safety", p: [
           "“There is no compliance position above the fire safety position.” A fire strategy covers design and construction; a fire risk assessment (FRA) covers an occupied building, its precautions and its people."
@@ -187,10 +191,10 @@ window.HMOX_COURSE = {
         { h: "HHSRS", p: [
           "The Housing Health and Safety Rating System is how councils judge hazards in any rented home. A 2026 amendment came into force on 23 June 2026: it cut the hazard list from 29 to 21 and added baseline indicators. “It got sharper.”"
         ], list: [
-          "Category 1 (a score above 1,000): the council must act. Category 2: it may act.",
+          "Category 1 (a score of 1,000 or more, now the High band): the council must act, and can fine the landlord up to £7,000 (from 22 June 2026). Category 2 (the Medium and Low bands): it may act.",
           "Hazards are judged against the most vulnerable people who could live there within 12 months, not the current tenants.",
           "No heating or hot water is Category 1 in any month. A self-contained studio under about 18 sqm can fail on size alone.",
-          "The HMO Management Regulations 2006 apply to every HMO, licensed or not, and are strict liability: “I was getting it fixed” is no defence. Councils issue civil penalties for each breach.",
+          "The HMO Management Regulations 2006 apply to every HMO, licensed or not, and are strict liability: “I was getting it fixed” is no defence. Councils can issue civil penalties of up to £40,000 for each offence (for conduct from 1 May 2026, up from £30,000), and every council now has a duty to enforce.",
           "Liability transfers to a buyer on completion."
         ]},
         { h: "Insurance: insured is not covered", list: [
@@ -199,7 +203,19 @@ window.HMOX_COURSE = {
           "Declare it as an HMO, with every material fact. If a provider or rent-to-rent operator places the occupants, declare it as a sublet. Tenant type is the biggest cause of voided HMO claims."
         ]},
         { h: "Energy", p: [
-          "Bring the energy assessor in before a refurbishment, not after. Expect the EPC method to change (the Home Energy Model); the details of the future minimum standard are not confirmed, so we never promise an outcome."
+          "Bring the energy assessor in before a refurbishment, not after. Expect the EPC method to change (the Home Energy Model). The 2030 minimum of C is confirmed policy, but the regulations are not yet made and how they will treat HMOs let by the room is not settled, so we never promise an outcome.",
+          "The Decent Homes Standard is due to apply to private rented homes from 2035: free of Category 1 hazards, in reasonable repair, with core facilities, thermal comfort, and free of damp and mould."
+        ]},
+        { h: "The HMO Standards Bible", p: [
+          "Our internal archive of HMO rules for England and Wales sits in SharePoint (ClientPortal.HMOX, \u201c9. HMO Standards Bible\u201d), checked December 2026. It holds the national rules with the official documents, a register of Article 4 directions, one file for every council (its local amenity and room-size standards, licensing schemes, Article 4 and planning policy) and checklists for valuations, the Health Pass, GDV appraisals and Location Intelligence Reports.",
+          "Start with \u201cStart here\u201d, then the council's file in its region folder. It is a research aid, not legal advice: before you rely on a figure for a client, check the council's own page or the legislation link given in the file, and treat low-confidence files as leads to check."
+        ]},
+        { h: "Wales is different", list: [
+          "Mandatory licensing covers HMOs of 3 or more storeys with 5 or more people; councils add their own additional licensing.",
+          "Every landlord and letting agent must register with Rent Smart Wales, and tenancies run under the Renting Homes (Wales) Act 2016 (occupation contracts), not the Renters' Rights Act.",
+          "There are no national minimum room sizes: each council sets its own.",
+          "Turning a house into a small HMO (C3 to C4) always needs planning permission, so Wales has no need for Article 4 directions.",
+          "Fire risk assessments for HMOs are coming under the Building Safety (Wales) Act 2026."
         ]},
         { h: "Red flags to raise straight away", list: [
           "No licence where one is needed, or more occupants than the licence allows.",
@@ -217,6 +233,10 @@ window.HMOX_COURSE = {
         { q: "An HMO is insured for half its rebuild cost. What does a £20,000 claim pay?", o: ["£10,000", "£20,000", "Nothing", "£15,000"], a: 0, why: "Averaging cuts every claim in proportion to the under-insurance." },
         { q: "What should the buildings sum insured be based on?", o: ["The rebuild cost", "The market value", "The price paid", "The mortgage balance"], a: 0, why: "Rebuild cost can far exceed value; re-check it at least every 3 years." },
         { q: "A seller says their gas certificate is “definitely somewhere”. How is it recorded?", o: ["Not confirmed", "Valid", "Not in place", "Partial"], a: 0, why: "We have been told it exists but have not seen it." },
+        { q: "A council's HMO standards ask for bigger bedrooms than the national 6.51 sqm. Which applies to an HMO it licenses?", o: ["The council's own standard: national figures are only the minimum", "The national figure always wins", "Whichever the landlord prefers", "Neither: room sizes are advisory"], a: 0, why: "Councils can and do set higher local standards; check the council's file in the HMO Standards Bible." },
+        { q: "What is the most a council can fine for an HMO licensing or management offence committed after 1 May 2026?", o: ["£40,000", "£5,000", "£7,000", "£30,000"], a: 0, why: "Up from £30,000; the £7,000 penalty is for a Category 1 hazard." },
+        { q: "A landlord wants to turn a family house in Cardiff into a 4-person HMO. What do they need?", o: ["Planning permission: in Wales, C3 to C4 always needs it", "Nothing, it is permitted development", "Only an HMO licence", "A Lawful Development Certificate first"], a: 0, why: "Wales has no C3 to C4 permitted development right." },
+        { q: "You find a figure for a council's licensing scheme in the HMO Standards Bible. What do you do before quoting it to a client?", o: ["Check the council's own page or the source link in the file", "Quote it straight away", "Round it up to be safe", "Ask the client to look it up"], a: 0, why: "Rules change; the Bible is a research aid, not legal advice." },
         { q: "A seller asks you to sort their EPC rating for the listing. What do you do?", o: ["Don't promise one; explain it is needed and how they can get it", "Promise it will be ready by launch", "Tell them HMOs don't need an EPC", "Use the EPC from next door"], a: 0, why: "We never promise a client an EPC." }
       ]
     },
@@ -232,14 +252,17 @@ window.HMOX_COURSE = {
           "The Renters' Rights Act 2025 came into force on 1 May 2026. Section 21 “no fault” evictions ended, and existing assured shorthold tenancies became assured periodic tenancies (APTs): rolling, with no fixed term.",
           "Landlords had to give tenants the government Information Sheet by 31 May 2026 (written key terms for verbal tenancies).",
           "Rent increases use Section 13 and Form 4A: at least two months' notice, no more than once a year, and the tenant can challenge an above-market rent at the First-tier Tribunal. Keep rent comparables on file.",
-          "No rent can be asked for before the tenancy is signed, and no bidding wars on rent.",
+          "No rent can be asked for before the tenancy is signed, no more than one month's rent in advance, and no bidding above the advertised rent.",
           "Pet requests must be considered; a refusal needs a valid reason.",
-          "Rent repayment orders now reach up to two years' rent. A landlord database, the Decent Homes Standard for private rentals, Awaab's Law and a private rented sector ombudsman are being brought in."
+          "Rent repayment orders now reach up to two years' rent, and civil penalties up to £40,000.",
+          "The landlord database (\u201cRegister your rental property\u201d) is opening region by region from 15 December 2026, at £65 a property a year. Landlords must register from 15 March 2027 in the West Midlands through to 15 November 2027 in the South West.",
+          "Still to come: the Decent Homes Standard for private rentals (from 2035), Awaab's Law for private landlords, and a landlord ombudsman with membership expected from 2028."
         ]},
         { h: "Possession", list: [
           "Possession is by Section 8 grounds on Form 3A, with evidence.",
           "The selling ground needs 4 months' notice and cannot be used in the first 12 months of a tenancy.",
           "Ground 4A lets student HMO landlords recover possession for the academic year, but only if its conditions are met, including a specific written statement at the start; it is easy to get wrong.",
+          "Rent arrears: the mandatory ground applies at 3 months' arrears, with 4 weeks' notice.",
           "Deposit protection is now a condition of possession."
         ]},
         { h: "What it means for HMOs", p: [
@@ -263,6 +286,7 @@ window.HMOX_COURSE = {
         { q: "What replaced assured shorthold tenancies?", o: ["Assured periodic tenancies, with no fixed term", "Twelve-month fixed terms", "Licences to occupy", "Section 21 tenancies"], a: 0, why: "APTs roll monthly with no fixed end date." },
         { q: "How can rent be increased under the Act?", o: ["Section 13 and Form 4A, two months' notice, at most once a year", "By email with one month's notice", "At any time with tenant agreement", "Only at the end of a fixed term"], a: 0, why: "The tenant can challenge an above-market rent at tribunal." },
         { q: "Under the selling ground, what notice is needed?", o: ["4 months, and not in the first 12 months of a tenancy", "2 months at any time", "A Section 21 notice", "6 weeks"], a: 0, why: "Section 21 is gone; selling needs a Section 8 ground." },
+        { q: "When must a landlord in the West Midlands register on the new landlord database?", o: ["From 15 March 2027 (it opened there on 15 December 2026)", "Never: it is voluntary", "By 1 May 2026", "Only when they sell"], a: 0, why: "The database opens region by region; registration duties follow from March to November 2027, at £65 a property a year." },
         { q: "How far do rent repayment orders now reach?", o: ["Up to two years' rent", "Six months' rent", "A fixed £5,000", "One month's rent"], a: 0, why: "They doubled from one year to two." },
         { q: "A landlord uses a managing agent. What can they not delegate?", o: ["The awareness and accountability", "Rent collection", "Viewings", "Repairs"], a: 0, why: "“The buck stops with the landlord.”" },
         { q: "What is HMO X's summary of the Act for HMOs?", o: ["Not the end of HMOs, but the end of winging it", "The end of the HMO market", "No change for landlords", "Only student HMOs are affected"], a: 0, why: "Well-run, well-documented HMOs are least affected." }
@@ -564,8 +588,8 @@ window.HMOX_COURSE = {
         ]},
         { h: "From offer to completion (Committed Sale)", list: [
           "The buyer passes AML and ID checks, names a solicitor and shows proof of funds before exclusivity.",
-          "On acceptance the buyer pays a £3,500 reservation deposit. The property comes off the market and the price is fixed, which stops gazundering.",
-          "A 56-day exclusivity period to exchange; completion typically within 14 days of exchange. A buyer who pulls out without good reason loses the deposit.",
+          "On acceptance the buyer pays a £3,500 reservation fee (no VAT), within 24 hours. The sale only counts as agreed once it is in our account. The property comes off the market and the price is fixed, which stops gazundering.",
+          "Exchange is due 56 days from the agreement (the buyer accepting the Committed Sale terms), adjustable when the memorandum of sale goes out; completion within 14 days of exchange. A buyer who pulls out without good reason loses the deposit.",
           "Valuation: ask the lender for a specialist HMO valuer, and send them the Buyer Valuation Pack and rent roll in advance. “A surveyor who arrives with the rent roll values the going concern. One who arrives cold values a house.”",
           "Prices are typically agreed around 3% to 4% below asking."
         ]},
@@ -683,7 +707,7 @@ window.HMOX_COURSE = {
         { h: "Committed Sale", list: [
           "Off-market first to matched investors, then the wider database, then the portals. Buyers can match their brief to our stock with Find My Next HMO.",
           "Buyers pass AML, ID and proof-of-funds checks and name a solicitor before exclusivity.",
-          "A £3,500 reservation deposit on acceptance, forfeited if the buyer doesn't proceed, then a binding 56-day exclusivity period to exchange."
+          "A £3,500 reservation fee (no VAT) on acceptance, forfeited if the buyer doesn't proceed; the sale is only agreed once it is paid. Exchange is then due 56 days from the agreement."
         ]},
         { h: "HMO X Auctions", list: [
           "Every lot is an HMO and every guide and reserve is set through the Tier Methodology. Combined reach of 600,000+ registered buyers through EIG, plus our own buyer database.",
@@ -800,8 +824,8 @@ window.HMOX_COURSE = {
         { h: "For sellers", p: ["All prices are plus VAT."], table: { head: ["Service", "What it is", "Fee"], rows: [
           ["Sales appraisal", "Richard's opening valuation: three bases of value, a tier read and a route recommendation.", "Free"],
           ["Consultancy Sales Appraisal (CSA)", "A 30-minute call with Richard: should I sell, when, how and through which route.", "£150, credited against the route chosen"],
-          ["Committed Sale", "Our structured private sale to vetted buyers, with a £3,500 buyer reservation deposit and 56-day exclusivity.", "£400 onboarding (deducted on completion) + 2%, minimum £4,000"],
-          ["HMO X Auctions", "A keen guide, about three weeks of campaign, a fixed date and exchange on the hammer.", "£400 onboarding + 2.5%, minimum £5,000. Option for the buyer to pay half"],
+          ["Committed Sale", "Our structured private sale to vetted buyers, with a £3,500 buyer reservation deposit and 56-day exclusivity.", "Onboarding fee set from Richard's appraisal (usually £400; reduced to £300 if the owner does their own inspection), deducted on completion, + 2%, minimum £4,000"],
+          ["HMO X Auctions", "A keen guide, about three weeks of campaign, a fixed date and exchange on the hammer.", "Onboarding fee set from Richard's appraisal (usually £400; reduced to £300 if the owner does their own inspection) + 2.5%, minimum £5,000. Option for the buyer to pay half"],
           ["Exit Planning", "A costed plan to lift the price over 12 to 36 months, then launch.", "£995 first HMO, £200 each extra HMO in the same market"],
           ["Back to Resi (X HMO)", "For HMOs worth more as a family home: site visit, three-way valuation and plan.", "£995, credited on completion"]
         ]}},
@@ -820,12 +844,14 @@ window.HMOX_COURSE = {
           ["Location Intelligence Report", "The full picture for one town: priced example HMOs, room rents by tier, demand against supply, best postcode districts", "Instant report £99 until 31 January 2027, then £199; hand-prepared report £299 where we don't yet cover the town", "Instant for covered towns; hand-prepared in 3 working days"]
         ]}},
         { h: "How the tools work", terms: [
-          ["What is credited", "Value My HMO's £19.99 is credited against the Committed Sale onboarding fee if the owner sells with us. The Health Pass, GDV and Location Intelligence Report fees are not credited. A consultation call's £150 is credited against the route the client chooses."],
+          ["What is credited", "Value My HMO's £19.99 is credited against the onboarding fee for that property if the owner sells it with us, through Committed Sale or HMO X Auctions. The Health Pass, GDV and Location Intelligence Report fees are not credited. A consultation call's £150 is credited against the route the client chooses."],
           ["One property file", "Value My HMO, the Health Pass and the GDV Appraisal share one property file in the client's browser, so answers carry across. Nothing leaves their device until they ask for a report."],
+          ["Richard checks every Health Pass", "When an owner finishes the HMO Health Pass and uploads their documents, our scan reads every document and photo, then Richard reviews it and signs it off. Only the signed-off link goes to the client; a report waiting for his check never does."],
           ["Indicative, not RICS", "The tools give indicative figures from our evidence. A valuer's follow-up confirms them with local comparables. The Health Pass is never free."]
         ]},
         { h: "Behind the scenes", terms: [
           ["Team Analyser", "Our buyer demand engine for the 320-town grid: a score, five reads, a price lever, route fit, comparables and room rents."],
+          ["The team portal", "reports.hmox.co.uk is where the work lives: valuation requests, onboarding, viewings, buyers, sales progression and targets. See the module on working in the team portal."],
           ["Weekly evidence scan", "Every Friday the evidence base is refreshed and the tools recalibrated. Every Monday the past week's auction lots are added."],
           ["Interactive reports", "Valuations can be issued as private web reports alongside the PDF. Figures must match exactly, and Richard approves them before they go."]
         ]},
@@ -837,11 +863,12 @@ window.HMOX_COURSE = {
         ]}
       ],
       questions: [
-        { q: "What is the Committed Sale fee?", o: ["£400 onboarding + 2%, minimum £4,000, plus VAT", "£1,000 onboarding + 3%, no minimum", "1.5% with no onboarding fee", "£995 fixed"], a: 0, why: "The onboarding fee is deducted on completion." },
-        { q: "What is the HMO X Auctions fee?", o: ["£400 onboarding + 2.5%, minimum £5,000, plus VAT", "£400 onboarding + 2%, minimum £4,000", "£150, credited", "10% of the hammer price"], a: 0, why: "There is also an option for the buyer to pay half the fee." },
-        { q: "What does Value My HMO cost?", o: ["£19.99 + VAT", "It is free", "£99 + VAT", "£150 + VAT"], a: 0, why: "Credited against the Committed Sale onboarding fee if the owner sells with us." },
+        { q: "What is the Committed Sale fee?", o: ["An onboarding fee set from Richard's appraisal, plus 2% with a £4,000 minimum, all plus VAT", "£1,000 onboarding + 3%, no minimum", "1.5% with no onboarding fee", "£995 fixed"], a: 0, why: "Each property's onboarding fee comes from Richard's appraisal and is deducted on completion." },
+        { q: "An owner selling with us asks if they can save on the onboarding fee by doing the inspection themselves. What do you say?", o: ["Yes: the onboarding fee can come down to £300 + VAT if they (or their agent) do their own inspection", "No, the fee is fixed whatever happens", "Only if they sell at auction", "Yes, the fee is waived completely"], a: 0, why: "The fee is set from Richard's appraisal, usually £400 + VAT including our inspection; the £300 option is there for owners who inspect themselves." },
+        { q: "What is the HMO X Auctions fee?", o: ["An onboarding fee set from Richard's appraisal, plus 2.5% with a £5,000 minimum, all plus VAT", "An onboarding fee plus 2% with a £4,000 minimum", "£150, credited", "10% of the hammer price"], a: 0, why: "There is also an option for the buyer to pay half the fee." },
+        { q: "What does Value My HMO cost?", o: ["£19.99 + VAT", "It is free", "£99 + VAT", "£150 + VAT"], a: 0, why: "Credited against that property's onboarding fee if the owner sells it with us, by Committed Sale or auction." },
         { q: "A client asks if the HMO Health Pass is free. What do you say?", o: ["It is £99 + VAT until 31 January 2027, then £299 + VAT, with 12 months' access to their live report", "Yes, it is free", "Only for auction sellers", "It is £995"], a: 0, why: "It must never be called free, and its fee is not credited against other services." },
-        { q: "A client paid £19.99 + VAT for Value My HMO and now wants to sell with us. What happens to that fee?", o: ["It is credited against the Committed Sale onboarding fee", "It is refunded in cash", "It is credited against any service", "Nothing"], a: 0, why: "Only Value My HMO is credited, and only against the Committed Sale onboarding fee." },
+        { q: "A client paid £19.99 + VAT for Value My HMO and now wants to sell with us. What happens to that fee?", o: ["It is credited against that property's onboarding fee, whether they sell by Committed Sale or at auction", "It is refunded in cash", "It is credited against any service", "Nothing"], a: 0, why: "Only Value My HMO is credited, and only against the onboarding fee for the property it was run on (Committed Sale or HMO X Auctions)." },
         { q: "What is the difference between the HMO Health Pass and the HMO Health Check?", o: ["The Health Pass is the £99 online tool with a 12-month live report; the Health Check is our £995 service with a visit from Richard", "They are the same thing", "The Health Check is the free version", "The Health Pass is only for sellers"], a: 0, why: "Similar names, very different products: don't mix them up with clients." },
         { q: "Which tool is free?", o: ["Find My Next HMO", "Value My HMO", "HMO Health Pass", "GDV Appraisal"], a: 0, why: "It matches buyers to towns and to HMO X stock." },
         { q: "Which service suits an owner who is holding, not selling?", o: ["HMO Health Check", "Committed Sale", "HMO X Auctions", "Back to Resi"], a: 0, why: "A hold-and-review diagnostic with a visit from Richard." },
@@ -921,7 +948,6 @@ window.HMOX_COURSE = {
         { h: "Sales, valuations and marketing", cards: [
           { name: "Nikki Yearsley", role: "Sales Broker", text: "Helps investors find and secure HMOs that fit their goals. £12m+ of HMO sales completed." },
           { name: "Kirby Butcher", role: "Sales Progression", text: "Takes every sale from agreed to completed, clearing blockers with buyers, sellers, solicitors and brokers." },
-          { name: "Richard Parsons", role: "Valuations Coordinator", text: "Coordinates our valuations and appraisals. 15+ years as an HMO investor." },
           { name: "Holly Hunt", role: "Marketing Lead", text: "Shapes how investors find and understand HMO X, from our public voice to the message behind every enquiry, and looks after the HMO X Hub and its members." },
           { name: "Ivy Comendador and Eric Cañete", role: "Sales and auction admin support", text: "Support the team by preparing every sales and auction listing and keeping enquiries moving." }
         ]},
@@ -962,7 +988,7 @@ window.HMOX_COURSE = {
         { q: "A Hub member has a question about their membership. Who looks after it?", o: ["Holly Hunt", "Georgia Hopewell", "Kirby Butcher", "Nikki Yearsley"], a: 0, why: "Holly looks after marketing and the Hub." },
         { q: "Who leads HMO X's strategy, market analysis and product development?", o: ["Richard Nicholls", "Holly Hunt", "Nikki Yearsley", "Kirby Butcher"], a: 0, why: "Richard sets the strategy, reads the market and leads our products and tools, alongside his valuation work." },
         { q: "Who manages HMO X's auctions?", o: ["Georgia Hopewell", "Nikki Yearsley", "Kirby Butcher", "Fran Perry"], a: 0, why: "Georgia is the Auction Manager." },
-        { q: "An offer has been accepted and the solicitors are slow. Who drives it to completion?", o: ["Kirby Butcher", "Holly Hunt", "Richard Parsons", "Ivy Comendador"], a: 0, why: "Kirby handles sales progression from agreed to completed." },
+        { q: "An offer has been accepted and the solicitors are slow. Who drives it to completion?", o: ["Kirby Butcher", "Holly Hunt", "Georgia Hopewell", "Ivy Comendador"], a: 0, why: "Kirby handles sales progression from agreed to completed." },
         { q: "A buyer asks which mortgage product to choose. What do you say?", o: ["That it is outside HMO X's remit, and refer them to a specialist broker", "Recommend the cheapest lender you know", "Tell them to ask the seller", "Give them lender criteria from our reports"], a: 0, why: "Mortgage products are outside our remit." },
         { q: "Who should a question about Article 4 or a Lawful Development Certificate go to?", o: ["Carianne Wells", "Alice Ibbotson", "George Sanford", "WM Legal"], a: 0, why: "Carianne Wells at Well Planned handles HMO planning." },
         { q: "Who writes the monthly Compliance Briefing?", o: ["Alice Ibbotson of Property Shield", "George Sanford", "Holly Hunt", "EIG"], a: 0, why: "Alice is a former HMO licensing officer and fire risk assessor." },
@@ -1010,6 +1036,114 @@ window.HMOX_COURSE = {
         { q: "Where can client names and addresses be kept?", o: ["In our client systems only", "In social posts", "In shared spreadsheets", "In report links"], a: 0, why: "They never leave our client systems." }
       ]
     },
+    /* ------------------------------------------------------------------ 15b */
+    {
+      id: "portal",
+      title: "Working in the team portal",
+      mins: 20,
+      summary: "How a seller's HMO moves through reports.hmox.co.uk from the first enquiry to completion, the checks that protect each step, and the rules for GHL, SharePoint and our targets.",
+      sections: [
+        { h: "One place for the work", p: [
+          "The team portal at reports.hmox.co.uk runs the whole seller and buyer journey. Sign in with your own login and your dashboard shows your own tasks first, by role, with red flags at the top. Richard also sees the whole team.",
+          "The menu is grouped as Dashboard, Properties, Investors, Consultancy and Team. We are replacing Apex27 with the portal page by page, so where a step still lives in Apex27 or EIG, the portal tells you."
+        ]},
+        { h: "A seller's HMO, step by step", table: { head: ["Step", "What happens", "In the portal"], rows: [
+          ["1. The lead arrives", "A sales appraisal request, a Value My HMO owner who is considering selling, or a lead from a call, event or referral", "Valuation requests (add a lead by hand at the top). Each lead gets a GHL card in the Valuation pipeline and a SharePoint folder"],
+          ["2. Richard values it", "His report goes out on its own private link, tied to the request", "The report page shows opens and clicks"],
+          ["3. Follow-up", "The seller chase (Fran) and the sales broker chase, sent through GHL from the right mailbox, at most one a day", "Chase buttons on the report page"],
+          ["4. Onboarding", "The owner pays the onboarding fee set from Richard's appraisal, signs the agreement, then uploads their documents", "Onboarding: Fran checks every section; Georgia signs off auction onboardings with Fran"],
+          ["5. Ready to launch", "A full compliance pack, the inspection report back and a valuation less than 3 months old", "Green, amber or red flags on the property; amber or red blocks launch unless Richard overrides"],
+          ["6. Live", "Committed Sale: buyers, viewings and offers. Auction: \u201cmore details\u201d goes straight to EIG's legal pack and to the auction team", "Live stock, the investor dashboards and the lot pages"],
+          ["7. Sale agreed", "Only once the buyer's £3,500 reservation fee is in our account", "\u201cMarry buyer and HMO\u201d on the buyer's page"],
+          ["8. To completion", "Exchange due 56 days from the agreement; completion within 14 days of exchange", "The sales progression file"]
+        ]}},
+        { h: "Flags that protect a sale", list: [
+          "Valuation over 3 months old: refresh it before a lender's valuation pack goes out.",
+          "Full compliance pack and inspection report: amber or red holds the launch.",
+          "Before a Committed Sale viewing is agreed: the buyer has passed AML and shown proof of funds, and has read the full details and the inspection report.",
+          "Right broker and lender: is this the right buyer for this HMO? See the module on lenders.",
+          "Viewings, buyer flags and sales progression in the portal are for Committed Sale. Auctions stay lean: the legal pack and bidding run through EIG."
+        ]},
+        { h: "Viewings, the sale and the lender pack", list: [
+          "Book a viewing with its flag checks: the buyer and the seller (or their agent, for access) get confirmations and the salesperson gets a task. Mark access confirmed, then done.",
+          "After the viewing the buyer is asked for feedback, with a reminder after 2 days. Feedback goes to the seller without the buyer's offer.",
+          "Marrying the buyer and the HMO moves the GHL card to Under Offer, files a note in SharePoint and sends the buyer their obligations and lender guidance.",
+          "The sales progression file holds the next actions, the chase log, the salesperson, the deadlines and progress links for the buyer and the seller.",
+          "The lender valuation pack is built in the portal; only Richard releases it to the lender's valuer."
+        ]},
+        { h: "The AI document check", p: [
+          "Every document an owner uploads at onboarding is read by an AI check as it arrives, and its flags (an expired certificate, rents that don't match the tenancy agreements, a floor area that conflicts with the EPC) appear on the onboarding page.",
+          "The flags are for the team to review and are never shown to owners: a wrong flag could worry a client. Check the document itself before you act on a flag."
+        ]},
+        { h: "GHL and SharePoint rules", list: [
+          "Emails to clients go from the right mailbox: sales@ for Committed Sale, auctions@ for HMO X Auctions, hello@ for everything else.",
+          "Every update to a contact is also saved as a note on the contact.",
+          "Keep each pipeline card on the right stage: the Targets page counts stage moves.",
+          "Each property has its own SharePoint folder; the portal files notes there (viewings, the agreed sale) automatically.",
+          "Nobody sets up a new GHL automation without Richard's or Holly's OK."
+        ]},
+        { h: "Targets and the weekly team call", p: [
+          "Our 2027 targets are counts, not pounds: listings, exchanges, completions and onboardings, read from the GHL pipeline stages with any manual adjustments. They are on the Targets page, with a snapshot every Monday at 8am.",
+          "Richard runs a 45-minute team call each week from the Team call page: a 5-minute slot for each person who reports numbers, their counts for the week, notes and actions, and a chase list of HMOs we have valued that have not yet onboarded. The weekly figures are on the Stats page."
+        ]}
+      ],
+      questions: [
+        { q: "When does a Committed Sale count as agreed in the portal?", o: ["Once the buyer's £3,500 reservation fee is in our account", "As soon as the buyer makes a verbal offer", "When the memorandum of sale is drafted", "At exchange"], a: 0, why: "\u201cMarry buyer and HMO\u201d only works once the reservation fee is paid." },
+        { q: "A buyer asks to view a Committed Sale HMO. What must be in place before the viewing is agreed?", o: ["AML and proof of funds, and the buyer has read the full details and the inspection report", "Nothing: viewings are open to anyone", "Only their phone number", "A signed exchange contract"], a: 0, why: "These flags protect the seller's tenants and our time: we work with qualified investors." },
+        { q: "The AI check flags that a gas certificate looks out of date. What do you do?", o: ["Check the document yourself before acting, and don't show the flag to the owner", "Forward the flag straight to the owner", "Ignore it: the AI is usually wrong", "Stop the onboarding"], a: 0, why: "AI flags are for the team to review; a wrong flag could worry a client." },
+        { q: "Which mailbox sends emails about a Committed Sale?", o: ["sales@", "auctions@", "hello@", "Your personal mailbox"], a: 0, why: "sales@ for Committed Sale, auctions@ for auctions, hello@ for everything else." },
+        { q: "You update a contact's details in GHL. What else do you do?", o: ["Save the update as a note on the contact", "Nothing", "Email Richard", "Delete the old card"], a: 0, why: "Every contact update is also saved as a note, so the history is kept." },
+        { q: "The valuation for a property about to launch is four months old. What does the portal do?", o: ["Flags it: refresh the valuation before the lender pack", "Nothing, valuations never expire", "Deletes the listing", "Emails the buyer"], a: 0, why: "A valuation over 3 months old is flagged on onboarding, the lot and the sale." },
+        { q: "How are our 2027 targets measured?", o: ["As counts read from the GHL pipeline stages", "In pounds of commission", "By the number of emails sent", "By Hub members"], a: 0, why: "Targets are counts, so keeping each card on the right stage keeps the Targets page right." },
+        { q: "Who releases a lender valuation pack to the lender's valuer?", o: ["Richard", "Any salesperson", "The buyer", "EIG"], a: 0, why: "The pack is built in the portal, and Richard releases it." }
+      ]
+    },
+
+    /* ------------------------------------------------------------------ 15c */
+    {
+      id: "investors",
+      title: "Investors and buyers",
+      mins: 15,
+      summary: "How investors find, follow and buy HMOs through us: their own dashboard, proof of funds, the inspection pack and live chat, match alerts, our engagement ranking, and what never goes to a buyer.",
+      sections: [
+        { h: "Every investor in one list", p: [
+          "Our investor list brings together everyone we know from Apex27, GHL and the investor portal, refreshed every night. Each investor has a page with their brief, what they have done and our notes, which are copied to GHL.",
+          "An investor only receives marketing emails if they gave consent. Anyone imported without marketing consent is marked \u201cno marketing\u201d: call them, don't email them campaigns."
+        ]},
+        { h: "The investor dashboard", list: [
+          "Investors sign in at reports.hmox.co.uk/investor with a one-time link by email, and get their own dashboard: HMOs matched to their budget, towns and distance, new since their last visit, Committed Sale and auction stock, coming soon, saved HMOs and news for their towns.",
+          "Find My Next HMO fills in their brief, and the dashboard keeps it.",
+          "From a lot they can lodge interest, request a viewing, ask a question or keep private notes. Each request reaches the team in GHL with a task for the next working day.",
+          "Offers and reservations still go through EIG for now: the lot page's \u201cBuy now\u201d button opens it."
+        ]},
+        { h: "Proof of funds, the inspection pack and live chat", terms: [
+          ["Proof of funds", "Investors upload it on their dashboard or the purchase page. The team checks it and marks it checked on the investor's page."],
+          ["The buyer inspection pack", "For a signed-off Committed Sale listing: certificates and their dates, lawful use, the rent roll by room number, occupancy, running costs and the inspection summary. Investors request the documents themselves through the portal."],
+          ["Live chat on a lot", "Answers only from that lot's signed-off pack and hands anything else to the team in GHL. It never gives a valuation opinion."],
+          ["The purchase page", "After the sale is agreed the buyer accepts the Committed Sale terms by typing their name, adds their solicitor and finance, and follows a 13-step timeline to completion."]
+        ]},
+        { h: "What never goes to a buyer", list: [
+          "Tenant names or jobs, deposits, the inspector's notes and photos, the seller's mortgage, and the documents themselves until they are requested through the portal.",
+          "Rent arrears: held back until an offer is accepted. Before then, the pack carries our policy line only.",
+          "The seller's contract terms with us.",
+          "House numbers and full postcodes on public pages: a buyer page shows the town and the postcode district only."
+        ]},
+        { h: "Match alerts and the engagement ranking", p: [
+          "Match alerts send a buyer one morning email of new HMOs that fit their brief, price cuts of 3% or more on HMOs we have already sent, and homes coming soon. A buyer chooses every morning, Mondays only, or off. Only Richard or Holly switch alerts on for everyone.",
+          "The ranking scores every investor by what they do (viewings, proof of funds, interest, questions, chat, briefs, visits), with older activity counting for less. Stages run Buying, Hot, Warm, New, Cooling and Cold. Sales call the hottest first; marketing works on the cooling and cold."
+        ]}
+      ],
+      questions: [
+        { q: "An investor in the list is marked \u201cno marketing\u201d. Can you add them to an email campaign?", o: ["No: they didn't give marketing consent, so call them instead", "Yes, everyone in the list can be emailed", "Only on Mondays", "Only if they are Hot"], a: 0, why: "Only investors who gave consent receive marketing emails." },
+        { q: "A buyer asks about rent arrears on a Committed Sale HMO before making an offer. What do you share?", o: ["Our policy line only; arrears are shared once an offer is accepted", "The full arrears figure", "The tenant's name and the amount owed", "Nothing at all, ever"], a: 0, why: "Arrears detail is held back until an offer is accepted." },
+        { q: "Which of these never goes into the buyer inspection pack?", o: ["Tenant names and jobs", "Certificate dates", "The rent roll by room number", "The inspection summary"], a: 0, why: "Rooms are numbered; tenants are never named." },
+        { q: "Where do Committed Sale offers and reservations go for now?", o: ["Through EIG, from the lot page's \u201cBuy now\u201d button", "By text to the salesperson", "In the live chat", "By post"], a: 0, why: "The portal drives engagement; offers and reservations stay on EIG for now." },
+        { q: "The buyer live chat is asked what the HMO is really worth. What does it do?", o: ["Declines to give a valuation and hands the question to the team", "Gives its own valuation", "Quotes the seller's lowest price", "Shuts down"], a: 0, why: "It answers only from the signed-off pack and never gives a valuation opinion." },
+        { q: "Who can switch match alerts on for every buyer?", o: ["Richard or Holly", "Any salesperson", "The buyers themselves", "EIG"], a: 0, why: "Buyers choose their own frequency, but the switch for everyone sits with Richard or Holly." },
+        { q: "Which investors should sales call first?", o: ["Those ranked Buying and Hot", "Those ranked Cold", "Whoever joined first", "Only past buyers"], a: 0, why: "The ranking puts the most engaged investors at the top; cooling and cold are for marketing." }
+      ]
+    },
+
     /* ------------------------------------------------------------------ 16 */
     {
       id: "case-study",
